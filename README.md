@@ -1,5 +1,11 @@
 # Google Mobile Ads SDK for Android
 
+> [!CAUTION]
+> The Google Mobile Ads SDK (`com.google.android.gms:play-services-ads`) is in
+maintenance mode. Use the
+[GMA Next-Gen SDK](https://github.com/googleads/gma-next-gen-sdk-android-examples)
+(`com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk`).
+
 [![Build Status](https://github.com/googleads/googleads-mobile-android-examples/actions/workflows/build.yml/badge.svg)](https://github.com/googleads/googleads-mobile-android-examples/actions/workflows/build.yml)
 
 The Google Mobile Ads SDK is the latest generation in Google mobile advertising,
